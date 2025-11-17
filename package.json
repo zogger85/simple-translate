@@ -33,7 +33,7 @@
     "opener": "^1.5.1",
     "sass-loader": "^14.2.1",
     "webextension-polyfill": "^0.3.1",
-    "webpack": "^5.88.2",
+    "webpack": "^5.102.1",
     "webpack-bundle-analyzer": "^4.9.1",
     "webpack-cli": "^4.8.0",
     "webpack-sources": "^3.2.0",
